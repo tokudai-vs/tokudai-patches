@@ -1,3 +1,9 @@
+## [1.4.0-dev.2](https://github.com/tokudai-vs/tokudai-patches/compare/v1.4.0-dev.1...v1.4.0-dev.2) (2026-11-29)
+
+### ✨ New Features
+
+* **mygate:** support v7.41.1, block Notice Board ads, and update home bloat patch ([0bf8d6d](https://github.com/tokudai-vs/tokudai-patches/commit/0bf8d6dfa09e6e9201629e5d5f2d017ceb1d041c))
+
 ## [1.4.0-dev.1](https://github.com/tokudai-vs/tokudai-patches/compare/v1.3.0...v1.4.0-dev.1) (2026-11-28)
 
 ### ✨ New Features

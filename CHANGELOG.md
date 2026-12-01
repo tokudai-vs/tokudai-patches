@@ -1,3 +1,9 @@
+## [1.4.0-dev.3](https://github.com/tokudai-vs/tokudai-patches/compare/v1.4.0-dev.2...v1.4.0-dev.3) (2026-12-01)
+
+### 🐛 Bug Fixes
+
+* **mygate:** block MyPulse sponsored notices in Notice Board and Community feed ([6310b3f](https://github.com/tokudai-vs/tokudai-patches/commit/6310b3ff2a9591c752b4101d82f22d91cfc14e0f))
+
 ## [1.4.0-dev.2](https://github.com/tokudai-vs/tokudai-patches/compare/v1.4.0-dev.1...v1.4.0-dev.2) (2026-11-29)
 
 ### ✨ New Features

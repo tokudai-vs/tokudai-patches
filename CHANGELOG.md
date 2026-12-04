@@ -1,3 +1,21 @@
+## [1.4.0-dev.3](https://github.com/tokudai-vs/tokudai-patches/compare/v1.4.0-dev.2...v1.4.0-dev.3) (2026-12-01)
+
+### 🐛 Bug Fixes
+
+* **mygate:** block MyPulse sponsored notices in Notice Board and Community feed ([6310b3f](https://github.com/tokudai-vs/tokudai-patches/commit/6310b3ff2a9591c752b4101d82f22d91cfc14e0f))
+
+## [1.4.0-dev.2](https://github.com/tokudai-vs/tokudai-patches/compare/v1.4.0-dev.1...v1.4.0-dev.2) (2026-11-29)
+
+### ✨ New Features
+
+* **mygate:** support v7.41.1, block Notice Board ads, and update home bloat patch ([0bf8d6d](https://github.com/tokudai-vs/tokudai-patches/commit/0bf8d6dfa09e6e9201629e5d5f2d017ceb1d041c))
+
+## [1.4.0-dev.1](https://github.com/tokudai-vs/tokudai-patches/compare/v1.3.0...v1.4.0-dev.1) (2026-11-28)
+
+### ✨ New Features
+
+* **mygate:** support v7.41.1, hide Notice Board WebView ads, and disable Flutter Community Posts in home bloat patch ([e8bba85](https://github.com/tokudai-vs/tokudai-patches/commit/e8bba8520f7d17b62948370b0ff8df7704172728))
+
 ## [1.3.0](https://github.com/tokudai-vs/tokudai-patches/compare/v1.2.0...v1.3.0) (2026-11-22)
 
 ### ✨ New Features

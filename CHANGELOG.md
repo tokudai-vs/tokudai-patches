@@ -1,3 +1,9 @@
+## [1.4.0-dev.6](https://github.com/tokudai-vs/tokudai-patches/compare/v1.4.0-dev.5...v1.4.0-dev.6) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* **mygate:** fix onPageStarted register crash, revert risky Dart enum swaps, and harden Notice Board JS filter ([0e1dabd](https://github.com/tokudai-vs/tokudai-patches/commit/0e1dabdf4cdb77b3fce64e2b0853e0d1e583993c))
+
 ## [1.4.0-dev.5](https://github.com/tokudai-vs/tokudai-patches/compare/v1.4.0-dev.4...v1.4.0-dev.5) (2026-12-07)
 
 ### ✨ New Features

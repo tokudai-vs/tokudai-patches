@@ -1,3 +1,9 @@
+## [1.4.0-dev.4](https://github.com/tokudai-vs/tokudai-patches/compare/v1.4.0-dev.3...v1.4.0-dev.4) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* **mygate:** fix 57-byte replacement length for classifieds-be-mint-01 host ([f7d82f7](https://github.com/tokudai-vs/tokudai-patches/commit/f7d82f70243d53353bf7f611c24e93d0c2930a57))
+
 ## [1.4.0-dev.3](https://github.com/tokudai-vs/tokudai-patches/compare/v1.4.0-dev.2...v1.4.0-dev.3) (2026-12-01)
 
 ### 🐛 Bug Fixes

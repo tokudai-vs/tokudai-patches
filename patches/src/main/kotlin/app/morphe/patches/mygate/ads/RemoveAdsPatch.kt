@@ -327,7 +327,7 @@ val removeAdsPatch = patch(
             // Endpoints & Image CDN Sinkholes
             "https://cmp.mygate.com/".toByteArray(Charsets.UTF_8) to "http://127.0.0.1:9099//".toByteArray(Charsets.UTF_8),
             "https://classifieds-be.mygate.com/".toByteArray(Charsets.UTF_8) to "http://127.0.0.1:9099/blocked-ads/".toByteArray(Charsets.UTF_8),
-            "https://classifieds-be-mint-01.me-central-1.mgmaglev.xyz/".toByteArray(Charsets.UTF_8) to "http://127.0.0.1:9099/blocked-classifieds-me-central-1/".toByteArray(Charsets.UTF_8),
+            "https://classifieds-be-mint-01.me-central-1.mgmaglev.xyz/".toByteArray(Charsets.UTF_8) to "http://127.0.0.1:9099/blocked-classifieds-me-central-001/".toByteArray(Charsets.UTF_8),
             "https://cmp.mint-01.mgmaglev.xyz/".toByteArray(Charsets.UTF_8) to "http://127.0.0.1:9099/blocked/xyz".toByteArray(Charsets.UTF_8),
             "https://trill.mygate.com/".toByteArray(Charsets.UTF_8) to "http://127.0.0.1:9099////".toByteArray(Charsets.UTF_8),
             "/digital/campaign/".toByteArray(Charsets.UTF_8) to "/blocked/campaign/".toByteArray(Charsets.UTF_8),

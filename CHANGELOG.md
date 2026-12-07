@@ -1,3 +1,9 @@
+## [1.4.0-dev.5](https://github.com/tokudai-vs/tokudai-patches/compare/v1.4.0-dev.4...v1.4.0-dev.5) (2026-12-07)
+
+### ✨ New Features
+
+* **mygate:** fix classifieds sinkhole length and add v7.42.0 support ([ddd16ae](https://github.com/tokudai-vs/tokudai-patches/commit/ddd16aef61230f67ae7415e9c1c144c8d1c1de69))
+
 ## [1.4.0-dev.4](https://github.com/tokudai-vs/tokudai-patches/compare/v1.4.0-dev.3...v1.4.0-dev.4) (2026-12-07)
 
 ### 🐛 Bug Fixes

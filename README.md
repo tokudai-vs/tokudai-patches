@@ -134,11 +134,12 @@ Removes promotional banners, financial cross-sells, Wynk/VMAX ad slots, and blan
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.4.0](https://github.com/tokudai-vs/tokudai-patches/releases/tag/v1.4.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**5 patches** across **1 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.5.0-dev.1](https://github.com/tokudai-vs/tokudai-patches/releases/tag/v1.5.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**15 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**MyGate**](PATCHES.md#mygate-commygateuser) | 5 | `7.38.2`, `7.39.0`, `7.40.1`, `7.41.0`, `7.41.1`, `7.42.0` | [`com.mygate.user`](https://play.google.com/store/apps/details?id=com.mygate.user) |
+| 1 | [**Airtel**](PATCHES.md#airtel-commyairtelapp) | 10 | — | [`com.myairtelapp`](https://play.google.com/store/apps/details?id=com.myairtelapp) |
+| 2 | [**MyGate**](PATCHES.md#mygate-commygateuser) | 5 | `7.38.2`, `7.39.0`, `7.40.1`, `7.41.0`, `7.41.1`, `7.42.0` | [`com.mygate.user`](https://play.google.com/store/apps/details?id=com.mygate.user) |
 <!-- PATCHES_END -->
 
 ---

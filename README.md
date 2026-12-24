@@ -13,14 +13,14 @@ Clean, ad-free experience, UI decluttering, and reliable enhancements for Androi
 | App | Package Name | Compatible Versions | APK Download / Notes |
 |---|---|---|---|
 | **Airtel** | `com.myairtelapp` | `4.156.2` *(unrestricted in bundle)* | Play Store / APKPure (merge split APKs with [AntiSplit-M](https://github.com/AbdurazaaqMohammed/AntiSplit-M) first) |
-| **MyGate** | `com.mygate.user` | `7.42.0`, `7.41.1`, `7.41.0`, `7.40.1`, `7.39.0`, `7.38.2` | [Direct APK (APKCube)](https://apkcube.com/mygate/com.mygate.user) |
+| **MyGate** | `com.mygate.user` | `7.43.0`, `7.42.0`, `7.41.1`, `7.41.0`, `7.40.1`, `7.39.0`, `7.38.2` | [Direct APK (APKCube)](https://apkcube.com/mygate/com.mygate.user) |
 
 ---
 
 ## 🛡️ MyGate (`com.mygate.user`)
 
 > **Direct APK download:** [APKCube MyGate Archive](https://apkcube.com/mygate/com.mygate.user)  
-> Supported and verified on MyGate version **7.42.0** (arm64-v8a).
+> Supported and verified on MyGate version **7.43.0** (arm64-v8a).
 
 Available as **5 modular, independent patches** so you can pick and choose exactly what you want:
 
@@ -139,7 +139,7 @@ Removes promotional banners, financial cross-sells, Wynk/VMAX ad slots, and blan
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
 | 1 | [**Airtel**](PATCHES.md#airtel-commyairtelapp) | 10 | — | [`com.myairtelapp`](https://play.google.com/store/apps/details?id=com.myairtelapp) |
-| 2 | [**MyGate**](PATCHES.md#mygate-commygateuser) | 5 | `7.38.2`, `7.39.0`, `7.40.1`, `7.41.0`, `7.41.1`, `7.42.0` | [`com.mygate.user`](https://play.google.com/store/apps/details?id=com.mygate.user) |
+| 2 | [**MyGate**](PATCHES.md#mygate-commygateuser) | 5 | `7.38.2`, `7.39.0`, `7.40.1`, `7.41.0`, `7.41.1`, `7.42.0`, `7.43.0` | [`com.mygate.user`](https://play.google.com/store/apps/details?id=com.mygate.user) |
 <!-- PATCHES_END -->
 
 ---

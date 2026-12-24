@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-09T09:58:07",
-  "description": "## [1.5.0](https://github.com/tokudai-vs/tokudai-patches/compare/v1.4.0...v1.5.0) (2026-12-09)\n\n### ✨ New Features\n\n* **airtel:** release MyAirtel debloat and RASP bypass patch suite ([cbedcff](https://github.com/tokudai-vs/tokudai-patches/commit/cbedcff00a021064bd1e9ebba40f57ea0cd15d92))\n* **airtel:** working v4.156.2 compatibility patch (14 classes) ([eb3ddba](https://github.com/tokudai-vs/tokudai-patches/commit/eb3ddba7b85d61acf4398f5535ddd37a69ad2ece))",
-  "download_url": "https://github.com/tokudai-vs/tokudai-patches/releases/download/v1.5.0/patches-1.5.0.mpp",
+  "created_at": "2026-12-24T13:00:10",
+  "description": "## [1.6.0-dev.1](https://github.com/tokudai-vs/tokudai-patches/compare/v1.5.0...v1.6.0-dev.1) (2026-12-24)\n\n### ✨ New Features\n\n* **mygate:** add support for version 7.43.0 ([ab96bf0](https://github.com/tokudai-vs/tokudai-patches/commit/ab96bf0448bcca4c2fb2930d6bb28d0b0cfed75a))",
+  "download_url": "https://github.com/tokudai-vs/tokudai-patches/releases/download/v1.6.0-dev.1/patches-1.6.0-dev.1.mpp",
   "signature_download_url": "",
-  "version": "1.5.0"
+  "version": "1.6.0-dev.1"
 }

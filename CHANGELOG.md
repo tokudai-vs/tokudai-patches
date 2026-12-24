@@ -1,3 +1,9 @@
+## [1.6.0-dev.1](https://github.com/tokudai-vs/tokudai-patches/compare/v1.5.0...v1.6.0-dev.1) (2026-12-24)
+
+### ✨ New Features
+
+* **mygate:** add support for version 7.43.0 ([ab96bf0](https://github.com/tokudai-vs/tokudai-patches/commit/ab96bf0448bcca4c2fb2930d6bb28d0b0cfed75a))
+
 ## [1.5.0](https://github.com/tokudai-vs/tokudai-patches/compare/v1.4.0...v1.5.0) (2026-12-09)
 
 ### ✨ New Features
